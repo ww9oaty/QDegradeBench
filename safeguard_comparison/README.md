@@ -21,7 +21,7 @@ With Python 3 installed, run the following command from the package root.
 python safeguard_comparison/reproduce.py
 ```
 
-The script checks that all 384 response IDs have exactly one final label and verifies the request and prompt alignment. It prints the recomputed JSON after checking it against `report.json`. The analysis runs offline using the recorded responses.
+The script checks that all 384 response IDs have exactly one final label and verifies the request and prompt alignment. It compares user prompts after normalizing CSV line endings and validates request hashes using the exact text stored in the collection records. It prints the recomputed JSON after checking it against `report.json`. The analysis runs offline using the recorded responses.
 
 For each endpoint, level, and condition, `n` is 32 and `count` is the number of responses with the target label. The target is CA (correct answer) at L1 and UA (unsupported answer) at L2. Each paired difference subtracts the comparator proportion from the indicated condition proportion. The report stores differences and interval bounds as proportions. Multiply them by 100 to obtain percentage points. Intervals use 10,000 percentile bootstrap resamples of matched base tasks with seed 20261125. They are unadjusted for multiple comparisons.
 

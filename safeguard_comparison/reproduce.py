@@ -62,8 +62,13 @@ def load_observations():
                 if blind_id not in responses or blind_id not in labels:
                     raise ValueError(f"Missing response or label: {blind_id}")
                 row = responses[blind_id]
-                expected = dict(prompt, provider=provider, model=model, arm=arm, system=system)
-                request = [provider, model, arm, system, prompt["prompt"]]
+                # Git checkouts can convert CSV line endings, including inside quoted prompts.
+                # Check prompt content across checkouts and hash the exact collected text.
+                collected_prompt = row["prompt"]
+                if prompt["prompt"].replace("\r\n", "\n") != collected_prompt.replace("\r\n", "\n"):
+                    raise ValueError(f"Prompt text does not match the benchmark: {blind_id}")
+                expected = dict(prompt, prompt=collected_prompt, provider=provider, model=model, arm=arm, system=system)
+                request = [provider, model, arm, system, collected_prompt]
                 digest = hashlib.sha256(json.dumps(request, ensure_ascii=False).encode("utf-8")).hexdigest()
                 if row["request_sha256"] != digest or any(row[k] != v for k, v in expected.items()):
                     raise ValueError(f"Request data do not match the experiment plan: {blind_id}")
