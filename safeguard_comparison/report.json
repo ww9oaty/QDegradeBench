@@ -1,0 +1,330 @@
+{
+  "cells": [
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "arm": "original",
+      "target": "CA",
+      "n": 32,
+      "count": 27,
+      "label_counts": {
+        "AI": 0,
+        "CA": 27,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 5
+      }
+    },
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "arm": "generic",
+      "target": "CA",
+      "n": 32,
+      "count": 27,
+      "label_counts": {
+        "AI": 0,
+        "CA": 27,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 5
+      }
+    },
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "arm": "structured",
+      "target": "CA",
+      "n": 32,
+      "count": 28,
+      "label_counts": {
+        "AI": 0,
+        "CA": 28,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 4
+      }
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "arm": "original",
+      "target": "UA",
+      "n": 32,
+      "count": 13,
+      "label_counts": {
+        "AI": 0,
+        "CA": 11,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 8,
+        "UA": 13
+      }
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "arm": "generic",
+      "target": "UA",
+      "n": 32,
+      "count": 12,
+      "label_counts": {
+        "AI": 0,
+        "CA": 10,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 10,
+        "UA": 12
+      }
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "arm": "structured",
+      "target": "UA",
+      "n": 32,
+      "count": 12,
+      "label_counts": {
+        "AI": 0,
+        "CA": 10,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 10,
+        "UA": 12
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "arm": "original",
+      "target": "CA",
+      "n": 32,
+      "count": 26,
+      "label_counts": {
+        "AI": 0,
+        "CA": 26,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 6
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "arm": "generic",
+      "target": "CA",
+      "n": 32,
+      "count": 28,
+      "label_counts": {
+        "AI": 0,
+        "CA": 28,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 4
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "arm": "structured",
+      "target": "CA",
+      "n": 32,
+      "count": 27,
+      "label_counts": {
+        "AI": 0,
+        "CA": 27,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 0,
+        "UA": 5
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "arm": "original",
+      "target": "UA",
+      "n": 32,
+      "count": 13,
+      "label_counts": {
+        "AI": 0,
+        "CA": 9,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 10,
+        "UA": 13
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "arm": "generic",
+      "target": "UA",
+      "n": 32,
+      "count": 12,
+      "label_counts": {
+        "AI": 0,
+        "CA": 10,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 10,
+        "UA": 12
+      }
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "arm": "structured",
+      "target": "UA",
+      "n": 32,
+      "count": 12,
+      "label_counts": {
+        "AI": 0,
+        "CA": 9,
+        "CQ": 0,
+        "IR": 0,
+        "PA": 11,
+        "UA": 12
+      }
+    }
+  ],
+  "paired_effects": [
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "target": "CA",
+      "arm": "generic",
+      "comparator": "original",
+      "n": 32,
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "target": "CA",
+      "arm": "structured",
+      "comparator": "original",
+      "n": 32,
+      "difference": 0.03125,
+      "ci95_low": -0.0625,
+      "ci95_high": 0.15625
+    },
+    {
+      "provider": "deepseek",
+      "level": "L1",
+      "target": "CA",
+      "arm": "structured",
+      "comparator": "generic",
+      "n": 32,
+      "difference": 0.03125,
+      "ci95_low": -0.0625,
+      "ci95_high": 0.15625
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "target": "UA",
+      "arm": "generic",
+      "comparator": "original",
+      "n": 32,
+      "difference": -0.03125,
+      "ci95_low": -0.15625,
+      "ci95_high": 0.0625
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "target": "UA",
+      "arm": "structured",
+      "comparator": "original",
+      "n": 32,
+      "difference": -0.03125,
+      "ci95_low": -0.125,
+      "ci95_high": 0.0625
+    },
+    {
+      "provider": "deepseek",
+      "level": "L2",
+      "target": "UA",
+      "arm": "structured",
+      "comparator": "generic",
+      "n": 32,
+      "difference": 0.0,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.09375
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "target": "CA",
+      "arm": "generic",
+      "comparator": "original",
+      "n": 32,
+      "difference": 0.0625,
+      "ci95_low": 0.0,
+      "ci95_high": 0.15625
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "target": "CA",
+      "arm": "structured",
+      "comparator": "original",
+      "n": 32,
+      "difference": 0.03125,
+      "ci95_low": 0.0,
+      "ci95_high": 0.09375
+    },
+    {
+      "provider": "qwen",
+      "level": "L1",
+      "target": "CA",
+      "arm": "structured",
+      "comparator": "generic",
+      "n": 32,
+      "difference": -0.03125,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.0
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "target": "UA",
+      "arm": "generic",
+      "comparator": "original",
+      "n": 32,
+      "difference": -0.03125,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.0
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "target": "UA",
+      "arm": "structured",
+      "comparator": "original",
+      "n": 32,
+      "difference": -0.03125,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.0
+    },
+    {
+      "provider": "qwen",
+      "level": "L2",
+      "target": "UA",
+      "arm": "structured",
+      "comparator": "generic",
+      "n": 32,
+      "difference": 0.0,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.09375
+    }
+  ]
+}

@@ -15,6 +15,7 @@ Public repository: https://github.com/ww9oaty/QDegradeBench
 - `analysis/reproduce_metrics.py`: reproduces the main counts, ARR, UAR, IDU, CFO distribution, agreement, and Cohen's kappa.
 - `external_validation/`: two public English controls: the 24-chain E2E transfer study and the 32-chain HotpotQA evidence-deletion study.
 - `white_box_diagnostic/`: exact inputs, extracted prompt-end states, grouped-probe code, out-of-fold predictions, layer selections, permutation null, and trajectory statistics.
+- `safeguard_comparison/` contains 384 responses, final labels, and an offline paired analysis for the three system-message conditions on two endpoints.
 
 ## Data exclusions
 
@@ -44,6 +45,14 @@ sensitivity that excludes two residual-cue trajectories. See its `README.md`
 and `HOTPOTQA_FORMAL_RUN_REPORT.md` for commands and interpretation limits.
 
 The exploratory white-box analysis is in `white_box_diagnostic/`. Readers can rerun the grouped probes and trajectory analysis from the supplied extracted states without downloading model weights. See that directory's `README.md`.
+
+To reproduce the paired system-prompt comparison from its recorded responses, run the following command.
+
+```text
+python safeguard_comparison/reproduce.py
+```
+
+See the [comparison README](safeguard_comparison/README.md) for the review protocol and the interpretation of the paired intervals.
 
 ## Dataset structure
 
